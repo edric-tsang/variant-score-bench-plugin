@@ -1,5 +1,5 @@
 {
-  "name": "variant-score-bench-marketplace"
+  "name": "variant-score-bench-marketplace",
   "description": "Plugins for benchmarking variant scores",
   "owner": {
     "name": "Edric Tsang"
