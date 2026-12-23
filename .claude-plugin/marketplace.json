@@ -1,0 +1,14 @@
+{
+  "name": "edric-tsang-plugins",
+  "description": "Plugins for benchmarking variant scores",
+  "owner": {
+    "name": "Edric Tsang"
+  },
+  "plugins": [
+    {
+      "name": "variant-score-bench-plugin",
+      "source": "./plugins/variant-score-bench-plugin",
+      "description": "Compare a model's variant scores against the published GPN-Star scores on benchmark datasets."
+    }
+  ]
+}
